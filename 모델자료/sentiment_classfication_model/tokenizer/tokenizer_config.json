@@ -1,0 +1,5 @@
+{
+  "model_max_length": 512,
+  "padding_side": "right",
+  "truncation_side": "right"
+}
